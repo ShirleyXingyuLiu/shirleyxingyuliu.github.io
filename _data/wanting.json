@@ -1,0 +1,142 @@
+[
+  {
+    "bridge": "A change in choice can reflect what the situation tells us, or what we hope to tell someone else.",
+    "prompt": "What if the host calls tea “our specialty”?",
+    "reply": "The rabbit might take the host’s words as a sign of quality. Or she might order tea to pay the host a compliment. Either way, the offer has given her a reason to choose tea.",
+    "lens": "Choice",
+    "idea": "What someone chooses depends in part on what the situation tells them.",
+    "id": "mirror-1",
+    "alt": "A field mouse tips the scales as it nibbles an apple opposite a pear.",
+    "area": "Ecological rationality",
+    "question": "Should context shape what we want?",
+    "images": [
+      "mirror-0.webp",
+      "balance-still.webp",
+      "balance-reveal.webp"
+    ],
+    "label": "Framing and social signaling",
+    "puzzle": "When is it rational to choose differently, even if the options stay the same?",
+    "projects": [
+      {
+        "title": "The information we receive",
+        "method": "Framing and rationality",
+        "paragraphs": [
+          "Would you judge the same beef differently if it were described as “80% lean” or “20% fat”? The numbers tell you the same thing. The speaker’s choice of words might tell you more.",
+          "I ask people to consider arguments for and against treating the two descriptions alike. Then I test whether those arguments change what they consider reasonable."
+        ],
+        "url": "https://link.springer.com/article/10.1007/s11299-025-00338-9",
+        "link": "Read the framing paper"
+      },
+      {
+        "title": "The information we convey",
+        "method": "Social signaling",
+        "paragraphs": [
+          "Would you make the same choice if someone were watching? A public decision can affect both what you get and what someone thinks of you.",
+          "I vary whether people expect others to evaluate their decisions and test how that affects their willingness to exercise self-control or cooperate."
+        ]
+      }
+    ]
+  },
+  {
+    "bridge": "We can act on a preference, question it, or arrange things so we’ll act differently next time.",
+    "prompt": "What if she wishes she preferred tea?",
+    "reply": "“I know I prefer coffee” is a reflection on her own taste. “I wish I preferred tea” expresses a preference about that taste. Perhaps she orders tea to cultivate the very preference she wishes she had.",
+    "lens": "Endorsement",
+    "idea": "We can recognize what we want and ask whether we want to want it.",
+    "id": "mirror-2",
+    "alt": "A cygnet sees an adult swan reflected in the lake.",
+    "area": "Reflection and agency",
+    "question": "What do we want?",
+    "images": [
+      "mirror-1.webp",
+      "scene-1.webp"
+    ],
+    "label": "Second-order preferences and self-nudging",
+    "puzzle": "You love fries and wish you ate them less often. Would you rather order them less often, want them less, or both?",
+    "projects": [
+      {
+        "title": "Changing what we want",
+        "method": "Second-order preferences",
+        "paragraphs": [
+          "We can have preferences about our own preferences. I study what happens when the desires we have conflict with the ones we wish we had.",
+          "I ask when people would choose to change a desire itself, and how that decision depends on its consequences, their moral convictions, and who they want to be."
+        ]
+      },
+      {
+        "title": "Changing how we choose",
+        "method": "Self-nudging",
+        "paragraphs": [
+          "Imagine signing yourself up for a review session weeks before an exam. When the day comes, attending is already the plan.",
+          "In a classroom experiment, I compared attendance when students could set their own default, when they received a standard nudge, and when they received no nudge."
+        ]
+      }
+    ]
+  },
+  {
+    "bridge": "The more a default could explain a choice, the less that choice may tell us about what someone wants.",
+    "prompt": "What if the tea was already poured?",
+    "reply": "The rabbit might keep the tea out of politeness even if she loves coffee. Now imagine the host poured coffee and she asked for tea instead. Which choice tells you more about her taste?",
+    "lens": "Inference",
+    "idea": "What a choice reveals about someone depends on what else could explain it.",
+    "id": "mirror-3",
+    "alt": "A rabbit peers through a magnifying glass at a teacup. The other tables are set for tea, too.",
+    "area": "Social inference",
+    "question": "What do others want?",
+    "images": [
+      "mirror-2.webp",
+      "tea-still.webp",
+      "tea-reveal.webp"
+    ],
+    "label": "Bayesian inverse decision-making",
+    "puzzle": "Your friend has tea with lunch. Did they keep the tea that came with the meal, or ask for it in place of coffee? Does it matter?",
+    "projects": [
+      {
+        "title": "When can a default explain a choice?",
+        "method": "Bayesian inverse decision-making",
+        "paragraphs": [
+          "Your friend might keep the tea because they love it, or because asking for coffee feels awkward. The default gives us another explanation for the very same choice.",
+          "I model how observers reason backward from a choice. They start with a belief about what a person might prefer, then update it by asking how likely that choice would be under different preferences. Would even a coffee lover have kept the tea?",
+          "I vary the cost of switching appointment times in one study and the social pressure to accept a dish in another. At each level, I compare judgments of people who end up with the same option. The more influence observers expect the default to have, the larger the predicted gap in inferred preference between switching to an option and accepting it by default.",
+          "A developmental extension asks when children begin to weigh these alternative explanations as they infer what other people want."
+        ],
+        "url": "https://escholarship.org/uc/item/9bq3d5ch",
+        "link": "Read the 2025 CogSci paper on defaults"
+      }
+    ]
+  },
+  {
+    "bridge": "Predicting what a machine will choose leaves open what, if anything, it wants.",
+    "prompt": "What if the clockwork bird chooses tea, too?",
+    "reply": "Would it still choose tea if it took longer to brew? Would it check the brewing time before deciding? If the same values predict both, we have a clue about how the bird evaluates its options.",
+    "lens": "Evaluation",
+    "idea": "The value placed on an outcome may guide choices across new situations.",
+    "id": "mirror-4",
+    "alt": "A mechanical bird stands among the instruments in an observatory.",
+    "area": "Preferences in AI",
+    "question": "Can machines want?",
+    "images": [
+      "mirror-3.webp",
+      "scene-3.webp"
+    ],
+    "label": "Preference generalization and information seeking",
+    "puzzle": "A language model keeps choosing tasks that protect privacy. What would convince us that privacy matters to its decisions?",
+    "projects": [
+      {
+        "title": "Predicting a choice it has never faced",
+        "method": "Preference generalization",
+        "paragraphs": [
+          "Suppose protecting someone’s privacy now comes at a financial cost. Can we predict which task the model will choose?",
+          "I estimate how a model weighs individual outcomes, then combine those estimates to predict its choices when familiar outcomes appear together in new ways."
+        ]
+      },
+      {
+        "title": "Watching what it asks to see",
+        "method": "Information seeking",
+        "paragraphs": [
+          "Before choosing between two tasks, a model can uncover one hidden detail about both. Will it ask about the privacy risks or the financial stakes?",
+          "I vary how large and how likely the consequences are. I test whether the model seeks out the information most likely to change its decision."
+        ]
+      }
+    ]
+  }
+]

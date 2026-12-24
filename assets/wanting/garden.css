@@ -167,10 +167,6 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--rose); outline
 
 [hidden] { display: none !important }
 
-#motion { min-height: 44px; padding-inline: 12px; text-decoration: underline }
-.paused *, .paused *::before, .paused *::after {
- animation: none !important; transition: none !important;
-}
 @media (prefers-reduced-motion: reduce) {
  .mist::before, .mist::after { animation: none !important }
 }

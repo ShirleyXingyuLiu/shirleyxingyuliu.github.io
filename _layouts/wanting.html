@@ -148,7 +148,6 @@
 </section>
 </main>
 <footer>
-<button id="motion" hidden>Pause motion</button>
 {% for profile in site.external %}
   {% unless profile.title == 'Mail' %}
     <a href="{{ profile.url | escape }}">{{ profile.title | replace: 'Linkedin', 'LinkedIn' }}</a>

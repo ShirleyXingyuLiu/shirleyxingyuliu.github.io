@@ -5,7 +5,6 @@ const reduce=matchMedia('(prefers-reduced-motion:reduce)')
 if (typeof room.showModal === 'function') setupRooms()
 
 function setupRooms() {
-  const motionOff = () => reduce.matches || document.documentElement.classList.contains('paused')
   let closing=false
   let s=initial, origin, running
   const content=[...gallery.querySelectorAll('#gallery > article')].map((a,i)=>{
@@ -18,12 +17,11 @@ function setupRooms() {
   gallery.classList.add('enhanced')
   q('#hint').hidden = false
   function stopMotion() {
-   if (motionOff()) {
+   if (reduce.matches) {
     for (const el of [room,scene,q('.inside')]) el.getAnimations?.().forEach(a=>a.finish())
    }
   }
   reduce.addEventListener?.('change',stopMotion)
-  document.addEventListener('motionchange',stopMotion)
   function showTopic(i){
    const d=content[i]
    room.style.setProperty('--accent',getComputedStyle(d.a).getPropertyValue('--accent'))
@@ -38,7 +36,7 @@ function setupRooms() {
    room.scrollTop=0
   }
   function iris(open,delay=0){
-   if(motionOff()||!room.animate)return
+   if(reduce.matches||!room.animate)return
    const r=origin.querySelector('.art').getBoundingClientRect()
    const x=(r.left+r.width/2),y=(r.top+r.height/2)
    const dist=Math.hypot(innerWidth,innerHeight)
@@ -84,7 +82,7 @@ function setupRooms() {
    s=change(s,{[direction]:content.length})
    showTopic(s.topic)
    q('#room-title').focus({preventScroll:true})
-   if(!motionOff())q('.inside').animate?.([{opacity:.25},{opacity:1}],{duration:470})
+   if(!reduce.matches)q('.inside').animate?.([{opacity:.25},{opacity:1}],{duration:470})
   }
   q('#previous').onclick=()=>turn('previous')
   q('#next').onclick=()=>turn('next')

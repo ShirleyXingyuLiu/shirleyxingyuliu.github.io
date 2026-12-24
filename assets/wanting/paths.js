@@ -52,18 +52,9 @@ for (const mirror of mirrors) {
  mirror.addEventListener('blur', () => { focused = null; select(hovered) })
 }
 
-const toggle = get('#motion')
 function syncMotion() {
- const paused = document.documentElement.classList.contains('paused')
- toggle.textContent = paused ? 'Resume motion' : 'Pause motion'
- toggle.hidden = motion.matches
- get('#glass').classList.toggle('drifting', !motion.matches && !paused && !document.hidden)
+ get('#glass').classList.toggle('drifting', !motion.matches && !document.hidden)
 }
-toggle.addEventListener('click', () => {
- document.documentElement.classList.toggle('paused')
- syncMotion()
- document.dispatchEvent(new Event('motionchange'))
-})
 motion.addEventListener?.('change', syncMotion)
 document.addEventListener('visibilitychange', syncMotion)
 syncMotion()

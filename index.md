@@ -1,5 +1,5 @@
 ---
 layout: wanting
-title: The Science of Wanting · Shirley (Xingyu) Liu
-author: Shirley (Xingyu) Liu
+title: The Science of Wanting · Xingyu (Shirley) Liu
+author: Xingyu (Shirley) Liu
 ---

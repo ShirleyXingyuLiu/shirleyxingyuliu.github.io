@@ -315,3 +315,21 @@ footer::before{left:0}footer::after{right:0;background-position:right bottom}
  .lead h1{max-width:7em;margin-inline:auto;font-size:clamp(2.68rem,12.5vw,3.45rem)}
  .lead .sub{margin-top:10px}
 }
+
+/* Homepage masthead */
+header .name { font-size:clamp(1.4rem,2.25vw,1.8rem); white-space:nowrap }
+header .academic { font-size:clamp(1.125rem,1.5vw,1.25rem) }
+@media (min-width:761px) {
+ header .academic { margin-left:auto }
+}
+@media (max-width:760px) {
+ header { padding:14px 0 3px; gap:2px }
+ header .name { max-width:calc(100% - 84px); white-space:normal; text-align:center }
+ header .academic a { padding-inline:9px }
+ header .academic a + a::before { margin-left:-11px }
+}
+@media (max-width:420px) {
+ #bookmark { height:44px }
+ #bookmark svg { width:21px; pointer-events:none }
+ header .academic { font-size:clamp(1rem,4.5vw,1.125rem) }
+}

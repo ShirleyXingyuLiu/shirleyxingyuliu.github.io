@@ -1,0 +1,12 @@
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400;font-display:swap;src:url('CormorantGaramond_400Regular.woff') format('woff')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:swap;src:url('CormorantGaramond_400Regular_Italic.woff') format('woff')}
+/* The same display face throughout the garden and the academic pages. */
+:root{--display:'Cormorant Garamond',var(--serif)}
+h1,h2,h3,h4,.mirror .question,.sign span,.salutation,.last-question,
+#title,#room-title,#signature,#rabbit,.coda h2,.lens h3,.project h3,.project h4{
+  font-family:var(--display);
+  font-kerning:normal;
+}
+h1,#signature,#room-title,#rabbit{letter-spacing:-.022em}
+h2,h3,h4,#title,.mirror .question,.coda h2,.lens h3,.project h3{letter-spacing:-.012em}
+#room-title,#rabbit,.project h3,.lens h3{line-height:1.12}

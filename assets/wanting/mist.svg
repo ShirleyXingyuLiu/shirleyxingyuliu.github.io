@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 250" width="300" height="250" preserveAspectRatio="none">
+ <filter id="vapour" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency=".011 .025" numOctaves="4" seed="36" stitchTiles="stitch"/>
+  <feColorMatrix values="0 0 0 0 1  0 0 0 0 .99  0 0 0 0 .97  0 0 0 3.8 -1.61"/>
+ </filter>
+ <rect width="300" height="250" filter="url(#vapour)"/>
+</svg>

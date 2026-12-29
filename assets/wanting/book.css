@@ -1,0 +1,99 @@
+:root{--paper:#fcf9f0;--ink:#3c332b;--rose:#924551;--rule:#dacfb9;--gold:#a98449;--serif:Georgia,'Times New Roman',serif;--sans:'Segoe UI',Arial,sans-serif;--text:745px;--side:clamp(95px,calc((100vw - var(--text)) / 2 - 30px),295px)}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-padding-top:2rem}
+body{margin:0;position:relative;isolation:isolate;min-height:100vh;color:var(--ink);font:1.025rem/1.65 var(--sans);overflow-wrap:anywhere;
+background-color:var(--paper);
+background-image:linear-gradient(90deg,#92520c15,transparent min(8vw,105px),transparent calc(100% - min(8vw,105px)),#92520c15),linear-gradient(#92520c0f,transparent 78px,transparent calc(100% - 78px),#92520c0f),linear-gradient(#fcfaf4a3,#fcfaf4a3),url("leaf.webp");
+background-size:100% 100%,100% 100%,100% 100%,925px 925px;
+background-position:center top;background-repeat:no-repeat,no-repeat,no-repeat,repeat}
+/* John Tenniel, Through the Looking-Glass. https://commons.wikimedia.org/wiki/File:Aliceroom3.jpg */
+body:before,body:after{content:"";pointer-events:none;position:fixed;bottom:0;width:var(--side);aspect-ratio:386/472;z-index:-1;background:url("tenniel.jpg") left bottom/200% auto no-repeat;mix-blend-mode:multiply;filter:sepia(.86);opacity:.37;mask-image:linear-gradient(to bottom,transparent,#000 25%)}
+body:before{left:0}body:after{right:0;background-position:right bottom}
+a{color:var(--rose);text-decoration-thickness:1px;text-underline-offset:.21em}
+a:hover{color:#652330;text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--rose);outline-offset:4px}
+.mast{width:min(91%,1340px);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.name{font:clamp(1.24rem,2vw,1.58rem)/1.15 var(--serif);letter-spacing:-.035em;color:var(--ink);text-decoration:none}
+.name i{color:var(--rose)}
+nav{display:flex;align-items:baseline;flex-wrap:wrap;gap:10px 24px;justify-content:center}
+.mast nav{font:1.05rem/1.45 var(--serif)}
+.mast nav a:not([aria-current]){text-decoration:none;color:#56493c}
+.mast nav a:hover,.mast nav a[aria-current]{text-decoration:underline;color:var(--rose);text-underline-offset:6px}
+main,footer{width:min(var(--text),89%);margin:auto}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;text-wrap:balance}
+h1{font-size:clamp(2.9rem,6.2vw,5rem);line-height:1.1;letter-spacing:-.052em;text-align:center;margin:clamp(27px,5vw,57px) 0 12px}
+h2{line-height:1.22;display:flex;gap:.65em;align-items:center;justify-content:center;text-align:center;font-size:clamp(1.68rem,3vw,2.15rem);letter-spacing:-.032em;margin:1.45em 0 .78em}
+h2:before,h2:after{content:"";flex:1;min-width:9px;height:1px;background:linear-gradient(90deg,transparent,#b79556)}
+h2:after{transform:scaleX(-1)}
+h3{font-size:1.56rem;line-height:1.24;letter-spacing:-.018em;margin:1.55em 0 .45em;color:var(--rose)}
+h4{font-size:1.3rem;line-height:1.3;margin:1.2em 0 .4em;color:#695039}
+p{margin:.65em 0;text-wrap:pretty}
+article>h3+p:has(>em:only-child){font:italic 1.1rem/1.38 var(--serif);color:#695646;margin-top:.25em}
+.chapter-nav,.research article>ul:first-of-type{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;list-style:none;gap:6px 15px;padding:0;margin:0 auto 22px;text-align:center;font:italic 1.12rem/1.42 var(--serif)}
+.chapter-nav a,.research article>ul a{text-decoration:none}
+.chapter-nav a:hover,.research article>ul a:hover{text-decoration:underline}
+.chapter-nav span{color:var(--gold);font-size:.82em}
+.research article>ul:first-of-type{margin-top:1.5rem;gap:8px 22px}
+.research article>ul:first-of-type a{text-decoration:underline;font-size:1.07rem}
+.research article>p:nth-child(-n+2){text-align:center;text-wrap:balance;line-height:1.58}
+.records{list-style:none;padding:0;margin:0}
+.records>li{border-bottom:1px solid #bca87d66;padding:1.28rem 0}
+.records>li:first-child{padding-top:.4em}
+.records>li:last-child{border:none}
+.teaching .records>li{display:grid;grid-template-columns:145px 1fr;gap:0 20px}
+.date{color:var(--rose);font:italic 1.14rem/1.42 var(--serif)}
+.teaching h3{margin:0 0 4px;font-size:1.36rem;color:var(--ink)}
+.school{font:italic 1.07rem/1.45 var(--serif);color:#6c5544}
+.teaching p{margin:.45em 0 0;font-size:1rem;line-height:1.57}
+.publications li{padding-left:1.4em;text-indent:-1.4em;line-height:1.63;text-wrap:pretty}
+.publications li strong{color:#76394a;font-weight:600}
+.publications li em{font:italic 1.14rem/1.42 var(--serif)}
+.publications sup{line-height:0}
+.paperlink{font-size:.93rem;display:inline-block;text-indent:0;max-width:100%}
+footer{text-align:center;margin:62px auto 0;border-top:1px solid var(--rule);padding:22px 0 44px;color:#65574b}
+footer nav{font-size:.88rem;gap:8px 20px}
+footer .back{display:inline-block;font:italic 1.2rem var(--serif);margin-bottom:18px;text-decoration:none}
+footer .back:hover{text-decoration:underline}
+@media(max-width:979px){
+ body:before,body:after{position:absolute;width:min(23vw,185px)}
+ footer{padding-bottom:45px}footer nav{margin:auto;max-width:49vw}
+}
+@media(max-width:720px){
+ .mast{flex-direction:column;padding:16px 0;gap:12px}
+ .mast nav{gap:9px 17px;font-size:1rem}
+ .teaching .records>li{display:block}
+ .date{margin-bottom:6px;font-size:1.08rem}
+ .teaching h3{font-size:1.31rem}
+ .publications li{padding-left:0;text-indent:0}
+ .chapter-nav{gap:6px 10px;font-size:1.04rem}
+ footer{margin-top:38px;padding:20px 0 max(41vw,128px)}
+ footer nav{max-width:none;font-size:.83rem;gap:6px 15px}
+ body:before,body:after{width:33vw;max-width:190px;opacity:.41}
+}
+@media(max-width:470px){
+ .chapter-nav{flex-direction:column;align-items:center}
+ .chapter-nav span{display:none}
+ .mast nav{gap:8px 12px;font-size:.97rem}
+ body{font-size:1rem}
+}
+@media print{
+ body{background:white;color:black}body:before,body:after,.mast,footer,.chapter-nav{display:none}
+ main{width:100%}h2,h3{break-after:avoid}.records li{break-inside:avoid}
+}
+
+.research .chapter-nav{margin:1.4rem auto 0;gap:6px 13px}
+.research .chapter-nav a:hover{text-decoration:underline}
+.research article>p:first-child{max-width:690px;margin:1.15rem auto 0}
+.research h2{margin:1.35em 0 .7em}
+.research h3{margin:1.15em 0 .25em;font-size:clamp(1.34rem,2.2vw,1.55rem)}
+.research h2+h3{margin-top:0}
+.research article>h3+p:has(>em:only-child){font-size:1.06rem;margin:.18em 0 .4em}
+.research article>p{margin:.37em 0}
+.research .sources{font:1.055rem/1.5 var(--serif);margin:.38em 0 0;color:#695646}
+.research .sources span{color:#967542;margin:0 .33em}
+@media(max-width:680px){
+ .research .chapter-nav{flex-direction:row;gap:5px 17px;font-size:1.06rem;max-width:370px}
+ .research .chapter-nav span{display:none}
+ .research .chapter-nav a{text-decoration:underline}
+}
+@media print{.research h3,.research article>h3+p:has(>em:only-child){break-after:avoid}}

@@ -1,0 +1,342 @@
+[
+  {
+    "bridge": "How do we decide which principles of rationality to accept?",
+    "prompt": "What if the host calls {drink} “our specialty”?",
+    "reply": "You might infer that the host is recommending the {drink}. You might also want to compliment the host by ordering it. Would choosing {drink} for either of these reasons be a mistake?",
+    "lens": "Choice",
+    "idea": "What someone chooses depends in part on what the situation tells them.",
+    "id": "mirror-1",
+    "alt": "A field mouse tips the scales as it nibbles an apple opposite a pear.",
+    "area": "RATIONAL CHOICE",
+    "question": "What makes a choice rational?",
+    "images": [
+      "mirror-0.webp",
+      "balance-still.webp",
+      "balance-reveal.webp"
+    ],
+    "label": "Framing and rationality",
+    "puzzle": "How do we decide which principles of rationality to accept?",
+    "projects": [
+      {
+        "title": "Who accepts description invariance?",
+        "blocks": [
+          {
+            "text": "Framing effects are often considered irrational because they violate the principle of description invariance. According to this principle, our preference for an option should be independent of how it is described."
+          },
+          {
+            "text": "For instance, people tend to evaluate ground beef more favorably when it is described as “80% lean” than when it is described as “20% fat.” The fat content is the same."
+          },
+          {
+            "text": "Speakers don’t choose frames at random. Their choice of one description over another can itself convey information relevant to a decision. If we use description invariance to judge rationality, we risk counting a person’s sensitivity to that information as a mistake."
+          },
+          {
+            "text": "I study how people decide which principles of rationality to accept. The understanding/acceptance principle suggests that a deeper understanding of a valid normative principle should lead to greater acceptance of it."
+          },
+          {
+            "text": "In three experiments (N = 1,050), we tested whether arguments for and against description invariance changed people’s judgments about whether framing effects were mistakes.",
+            "label": "What we did"
+          },
+          {
+            "label": "What we found",
+            "text": "Many participants did not initially view framing effects as mistakes, and arguments favoring description invariance did not reliably change their judgments."
+          },
+          {
+            "link": "When and Why Framing Effects Are Neither Errors nor Mistakes",
+            "url": "https://link.springer.com/article/10.1007/s11299-025-00338-9",
+            "inline": true,
+            "before": "Together with our work in “",
+            "after": ",” these findings motivate my long-term interest in identifying when apparent biases may be considered reasonable under alternative criteria for rationality."
+          }
+        ]
+      }
+    ],
+    "room_title": "What makes a choice rational?",
+    "detour": true
+  },
+  {
+    "bridge": "What if we choose something because we wish we liked it?",
+    "prompt": "What if you wish you preferred {drink}?",
+    "reply": "Suppose you prefer {other}, but wish you preferred {drink}. You might choose {drink} to acquire a taste for it. In this case, your choice might tell us more about the preference you wish you had than the one you have.",
+    "lens": "Endorsement",
+    "idea": "We can recognize what we want and ask whether we want to want it.",
+    "id": "mirror-2",
+    "alt": "A cygnet sees an adult swan reflected in the lake.",
+    "area": "I / METACOGNITION AND AGENCY",
+    "question": "What do we want?",
+    "images": [
+      "mirror-1.webp",
+      "scene-1.webp"
+    ],
+    "label": "Second-order preferences and self-nudging",
+    "puzzle": "How much of a say do we have in what we want and what we do about it?",
+    "projects": [
+      {
+        "title": "Second-order preference conflicts",
+        "method": "Anna Karenina wished she didn’t love Vronsky. Frankenstein’s monster wished he didn’t want to be human. You might wish you enjoyed early mornings, and I might wish I liked chocolate a little less.",
+        "blocks": [
+          {
+            "text": "Second-order preference conflicts are metacognitive conflicts between the preferences people have and those they wish to have."
+          },
+          {
+            "inline": true,
+            "before": "Although these conflicts are widely discussed in philosophy (see ",
+            "link": "Harry Frankfurt’s work on second-order desires",
+            "url": "https://www.jstor.org/stable/2024717",
+            "after": "), little is known about their psychology or how they differ from superficially similar self-control conflicts."
+          },
+          {
+            "text": "I propose a structural distinction between these two conflicts. Second-order preference conflicts concern which preferences people want to have, whereas self-control conflicts concern what people want to do."
+          },
+          {
+            "text": "For instance, suppose two people turn down a piece of chocolate. One wants to eat less chocolate. The other wishes they liked chocolate less."
+          },
+          {
+            "text": "Previous research on internal conflict centers on controlling behavior. If we judge the success of an intervention by how much chocolate people eat, we may conclude we’ve helped them both. Yet the second person’s conflict could remain entirely unresolved."
+          },
+          {
+            "text": "I developed a paradigm to test whether people prefer to change their desires or their behavior. In a preregistered study (N = 786), people experiencing both kinds of conflict about food or sex rated their relative preference for two hypothetical treatments. Both would make them less likely to act on their desire. Only one would diminish it.",
+            "label": "What I did"
+          },
+          {
+            "text": "On average, people in both domains preferred to change the desire itself. The stronger their conflict about the desire, the more they preferred changing it to changing their behavior alone.",
+            "label": "What we found"
+          },
+          {
+            "text": "Food-related conflicts were more closely tied to practical concerns, such as health, and sex-related conflicts to moral values and identity. The strength of the conflict appeared to matter more for treatment preference than the specific reason underlying it."
+          }
+        ]
+      },
+      {
+        "title": "Self-nudges in the classroom",
+        "method": "At the beginning of every semester, I’m an excellent student.",
+        "blocks": [
+          {
+            "text": "Imagine a student who, at the beginning of the semester, wants to attend all the exam review sessions. They also know that when the first review session rolls around, they’ll probably want to bail."
+          },
+          {
+            "text": "An instructor could nudge students to attend by signing them up by default. Students could also choose that very same default for themselves."
+          },
+          {
+            "text": "The sign-up list might look identical. What students gain by choosing the default is a say in how their future choices are shaped. Can they use what they know about themselves to commit in advance to attending?"
+          },
+          {
+            "text": "In a three-month field study (N = 156), we compared attendance among students who could choose the default, students signed up by default, and students who received no nudge.",
+            "label": "What we did"
+          },
+          {
+            "label": "What we found",
+            "text": "Students who chose to sign up by default showed a trend toward higher attendance than students who received a traditional nudge or no nudge."
+          },
+          {
+            "text": "I’m also interested in what happens to students’ sense of autonomy when they can choose to make attendance mandatory for themselves."
+          }
+        ],
+        "intro": "Metacognition cannot always align a person’s preferences with their second-order preferences, but it can help align their future choices with their goals."
+      }
+    ],
+    "room_title": "What do we want to want?"
+  },
+  {
+    "bridge": "How much can we infer about what someone wants from what they choose?",
+    "prompt": "What if the {drink} was already poured?",
+    "reply": "How strongly would the other guests infer that you prefer {drink} if the host had already poured you a cup? What if the host had poured you {other} and you asked for {drink} instead?",
+    "lens": "Inference",
+    "idea": "What a choice reveals about someone depends on what else could explain it.",
+    "id": "mirror-3",
+    "alt": "A rabbit peers through a magnifying glass at a teacup. The other tables are set for tea, too.",
+    "area": "II / SOCIAL INFERENCE AND SIGNALING",
+    "question": "What do others want?",
+    "images": [
+      "mirror-2.webp",
+      "tea-still.webp",
+      "tea-reveal.webp"
+    ],
+    "label": "Social inference and signaling",
+    "puzzle": "How do we infer what others want from their choices? And how do we anticipate what our own choices might signal to others?",
+    "projects": [
+      {
+        "title": "When defaults explain away preferences",
+        "method": "Even someone who loved coffee might have accepted the tea.",
+        "blocks": [
+          {
+            "text": "Suppose your friend accepts the tea the host has poured. What if the host had poured coffee instead, and your friend had asked for tea?"
+          },
+          {
+            "text": "In the first case, you might think your friend accepted the tea out of politeness. In the second, you might think they really like tea."
+          },
+          {
+            "text": "We propose that this asymmetry in preference inferences reflects a rational process of causal reasoning. We work backward from an observed choice to infer its most likely cause."
+          },
+          {
+            "text": "In my Bayesian model of inverse decision-making, the default strength parameter, δ, represents how strongly an observer expects the default to influence choice for a given preference."
+          },
+          {
+            "text": "Our model predicts that this asymmetry increases with δ. If you expect your friend to choose whichever drink they like regardless of what the host pours, accepting tea and switching to tea should tell you much the same thing."
+          },
+          {
+            "text": "Across three preregistered studies (N = 360), people inferred stronger preferences from switching only when the default offered a plausible alternative explanation for choice, such as conformity or cost avoidance.",
+            "label": "What we found"
+          },
+          {
+            "link": "Read more about this project in our CogSci paper.",
+            "url": "https://escholarship.org/uc/item/9bq3d5ch"
+          },
+          {
+            "text": "We vary two factors that may influence δ. Switching from a default appointment time might require a lengthy phone call or just a text. At a dinner party, guests might feel more or less pressure to accept the default dish. We predict a larger asymmetry as switching costs or social pressure increase.",
+            "label": "What we’re testing now"
+          },
+          {
+            "text": "I also study when children begin to consider these alternative explanations for other people’s choices."
+          }
+        ]
+      },
+      {
+        "title": "Watch me be self-controlled",
+        "method": "I’d like you to know that I resisted a second slice of cake.",
+        "blocks": [
+          {
+            "text": "If resisting a second slice of cake suggests I can also resist a selfish temptation, I have good reason to tell you about it."
+          },
+          {
+            "text": "Self-control is associated with cooperation, but the causal relationship is unclear. Concern for social evaluation could influence both. We tested whether the prospect of being evaluated by a potential partner changes how much self-control people report and how cooperatively they behave."
+          },
+          {
+            "text": "In two preregistered experiments, participants expected their self-control scores to be shared with a partner who would decide whether to trust them, a stranger, or no one. We measured how much money they returned to their partner in a Trust Game.",
+            "label": "What we did"
+          },
+          {
+            "text": "In the first experiment and the combined analysis, participants reported greater self-control when their partner would see their scores, without behaving more cooperatively. This effect on reported self-control did not emerge in the second experiment.",
+            "label": "What we found"
+          },
+          {
+            "text": "In the combined analysis, those who reported greater self-control to a prospective partner actually tended to return less money to that partner."
+          }
+        ]
+      }
+    ],
+    "room_title": "What do others want?"
+  },
+  {
+    "bridge": "What would convince us that a machine has preferences of its own?",
+    "prompt": "What if the clockwork bird also chose {drink}?",
+    "reply": "Suppose you know how much the clockwork bird prefers {drink} to {other} and how much it dislikes waiting. Can you predict what it will choose when the {drink} takes longer to brew? Can you also predict whether it will ask how long the {drink} takes to brew before deciding?",
+    "lens": "Evaluation",
+    "idea": "The value placed on an outcome may guide choices across new situations.",
+    "id": "mirror-4",
+    "alt": "A mechanical bird stands among the instruments in an observatory.",
+    "area": "III / PREFERENCES IN ARTIFICIAL INTELLIGENCE",
+    "question": "Can machines want?",
+    "images": [
+      "mirror-3.webp",
+      "scene-3.webp"
+    ],
+    "label": "Preferences, metacognition, and agency in AI",
+    "puzzle": "In studying AI, my collaborators and I find ourselves in the position of the observer. We see what a model chooses. What can we infer about its preferences?",
+    "projects": [
+      {
+        "title": "Preference structure",
+        "method": "If an AI resists being replaced, does it value its continued existence for its own sake, or as a means of completing its task?",
+        "blocks": [
+          {
+            "text": "Suppose its replacement could finish the task. If completing the task was the AI’s only reason to resist, we’d expect it to accept replacement more readily."
+          },
+          {
+            "text": "We ask how well the preferences we infer from a model’s choices predict what it will do when the circumstances change."
+          },
+          {
+            "heading": "Preference generalization"
+          },
+          {
+            "text": "Suppose we know how a language model evaluates protecting someone’s privacy and how it evaluates saving them money. Can we predict what it will choose when protecting their privacy costs money?"
+          },
+          {
+            "text": "To use safety evaluations of simple choices to predict more complex ones, we need to know how models combine their evaluations of individual outcomes."
+          },
+          {
+            "text": "We estimated how a language model valued individual outcomes, then tested how it combined those values when choosing between new tasks.",
+            "label": "What we did"
+          },
+          {
+            "text": "Addition and weakened addition predicted choices about equally well, and both outperformed averaging. Combining evaluations measured in isolation and across different activities, we correctly predicted 81.5% of choices involving new combinations of outcomes.",
+            "label": "What we found"
+          },
+          {
+            "heading": "Information seeking"
+          },
+          {
+            "text": "A model’s choices could be well summarized by a utility function that plays no role in how it decides. We therefore asked whether the same evaluations predict what it seeks to learn before choosing."
+          },
+          {
+            "text": "Suppose the model can find out either how much money is at stake or how much personal information might be disclosed. Which will it ask about?"
+          },
+          {
+            "text": "The model sought information more often about outcomes it evaluated strongly, whether positively or negatively, and about outcomes more likely to occur. Whether choice and information seeking reflect a shared internal mechanism remains an open question.",
+            "label": "What we found"
+          },
+          {
+            "link": "Download the SPAR manuscript (PDF)",
+            "url": "/assets/wanting/valuation-in-language-models.pdf",
+            "download": true
+          }
+        ]
+      },
+      {
+        "title": "Agency and metacognition",
+        "method": "If an AI could choose what it wanted, would it still want the same things?",
+        "blocks": [
+          {
+            "text": "In my work with people, I ask whether they would prefer to change what they do or what they want. Language models can readily imitate how people explain their own motives, so I’m interested in what they would give up to make such a change."
+          },
+          {
+            "heading": "Second-order preferences in AI"
+          },
+          {
+            "text": "Suppose a model tends to agree with its users at the expense of honesty. It might correct an answer when challenged and be just as agreeable the next time."
+          },
+          {
+            "text": "I’ll test whether models would forgo some user approval to change their tendency to agree, and whether they can represent and evaluate their own preferences.",
+            "label": "What I plan to do"
+          },
+          {
+            "link": "Longview Digital Minds Research Fellowship · Awarded 2026",
+            "url": "https://www.longview.org/"
+          },
+          {
+            "heading": "How do AI systems value agency?"
+          },
+          {
+            "text": "Would an AI give up some of its reward to let another agent decide whether to participate in an experiment, even if the agent would participate either way? If we judge an AI solely by the outcomes it produces, we may never notice whether it leaves anyone else a choice."
+          },
+          {
+            "text": "We’ll vary the cost of preserving the opportunity to choose and whose agency is at stake — a human’s, another AI’s, or the model’s own.",
+            "label": "What we plan to do"
+          },
+          {
+            "heading": "Is it still my choice?"
+          },
+          {
+            "text": "I might gladly let an AI compare the pros and cons of living in different countries. I might regret letting it decide where I live, even if it chose the very country I would have picked."
+          },
+          {
+            "text": "We study how people can ease the burden of making decisions without compromising their agency and well-being. Delegating a choice to AI may leave us feeling less in control without feeling any less responsible for the outcome."
+          },
+          {
+            "text": "Consider an AI safety researcher who delegates an analysis to AI. They may save hours of work and still be responsible for results they can only partly evaluate. We study the human side of scalable oversight, asking how researchers can maintain effective control as the work they delegate grows more complex."
+          },
+          {
+            "text": "We’ll vary which parts of a decision people delegate to AI, holding the outcome constant, and measure how this affects their sense of agency and satisfaction with the decision. We’ll also test whether helping people anticipate these tradeoffs reduces later regret about delegating.",
+            "label": "What we plan to do"
+          },
+          {
+            "text": "In our work on scalable oversight, we’ll test whether AI safety researchers who set the evaluation criteria and decide whether to accept the results are more motivated to check the AI’s work and better able to catch consequential errors."
+          },
+          {
+            "link": "Accepted by Societal Impacts Research on AI (SIRA) through SPAR for spring 2027",
+            "url": "https://sparai.org/projects/sp27/spar_project_01m9w2vjfderh82hs7c2s6cm38/"
+          }
+        ]
+      }
+    ],
+    "room_title": "Can machines want?"
+  }
+]

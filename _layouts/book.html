@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title }} · Xingyu (Shirley) Liu</title>
+<link rel="stylesheet" href="/assets/wanting/book.css">
+<link rel="stylesheet" href="/assets/wanting/headings.css">
+</head>
+<body class="{{ page.book_class }}">
+<header class="mast">
+<a class="name" href="/" aria-label="Xingyu (Shirley) Liu, back to the garden">Xingyu <i>(Shirley)</i> Liu</a>
+<nav aria-label="Academic">
+<a href="/CV_ShirleyLiu_2026.pdf" target="_blank" rel="noopener">CV</a>
+<a href="/Research/"{% if page.title == 'Research' %} aria-current="page"{% endif %}>Research</a>
+<a href="/publications/"{% if page.title == 'Publications' %} aria-current="page"{% endif %}>Publications</a>
+<a href="/Teaching/"{% if page.title == 'Teaching' %} aria-current="page"{% endif %}>Teaching</a>
+</nav></header>
+<main><h1>{{ page.title }}</h1>
+<article>{{ content }}</article>
+</main>
+<footer><a class="back" href="/">← Back to the garden</a>
+<nav aria-label="Contact and profiles"><a href="mailto:shirleyliu@cmu.edu">Email</a><a href="https://www.linkedin.com/in/shirley-xingyu-liu-784b38105/">LinkedIn</a><a href="https://scholar.google.com/citations?user=XYhN2dQAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a></nav>
+</footer>
+</body></html>

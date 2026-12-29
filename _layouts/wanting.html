@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title | escape }}</title>
+<meta name="author" content="{{ page.author }}">
+<link rel="canonical" href="https://shirleyxingyuliu.github.io/">
+<link rel="alternate" type="application/atom+xml" href="{{ '/feed.xml' | relative_url }}">
+<meta name="description" content="Four illustrated questions about preferences, choice, and artificial minds. Research by {{ site.author | escape }}.">
+<link rel="stylesheet" href="{{ 'style.css' | prepend: '/assets/wanting/' | relative_url }}">
+<link rel="stylesheet" href="{{ 'garden.css' | prepend: '/assets/wanting/' | relative_url }}">
+<link rel="stylesheet" href="/assets/wanting/headings.css">
+<script type="module" src="{{ '/assets/wanting/contact.js' | relative_url }}"></script>
+<script type="module" src="{{ '/assets/wanting/paths.js' | relative_url }}"></script>
+<script type="module" src="{{ '/assets/wanting/interact.js' | relative_url }}"></script>
+<script type="module" src="{{ '/assets/wanting/invitation.js' | relative_url }}"></script>
+</head>
+<body>
+<header>
+<a id="bookmark" href="{{ '/CV_ShirleyLiu_2026.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View {{ site.author | escape }}’s CV (PDF, opens in a new tab)">
+<svg aria-hidden="true" viewBox="0 0 64 194" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="silk">
+   <stop stop-color="#50182b"/><stop offset=".065" stop-color="#af465d"/><stop offset=".18" stop-color="#80243d"/><stop offset=".5" stop-color="#ac4457"/><stop offset=".8" stop-color="#903049"/><stop offset=".96" stop-color="#b45361"/><stop offset="1" stop-color="#591d34"/>
+  </linearGradient>
+  <linearGradient id="fold" x2="0" y2="1">
+   <stop stop-color="#270c1c" stop-opacity=".64"/><stop offset=".085" stop-color="#4e0b24" stop-opacity=".05"/><stop offset=".26" stop-color="#ffdfb8" stop-opacity=".18"/><stop offset=".55" stop-color="#27071c" stop-opacity=".13"/><stop offset=".88" stop-color="#ffce9e" stop-opacity=".09"/><stop offset="1" stop-color="#330925" stop-opacity=".35"/>
+  </linearGradient>
+  <linearGradient id="brass" x2=".86" y2=".3">
+   <stop stop-color="#82501b"/><stop offset=".27" stop-color="#ffdd89"/><stop offset=".48" stop-color="#bf832d"/><stop offset=".66" stop-color="#ffedaa"/><stop offset="1" stop-color="#976020"/>
+  </linearGradient>
+  <pattern id="weft" width="3" height="2" patternUnits="userSpaceOnUse"><path d="M0 0H3" stroke="#ffd4bd" stroke-opacity=".17" stroke-width=".8"/></pattern>
+  <path id="silhouette" d="M7 0H57V127L32 108 7 127Z"/>
+  <path id="bow" d="M32 151C30 146 21 149 21 141C21 136 26 135 28 137C23 127 41 127 36 137C38 135 43 136 43 141C43 149 34 146 32 151Z"/>
+ </defs>
+ <use href="#silhouette" fill="url(#silk)"/><use href="#silhouette" fill="url(#weft)"/><use href="#silhouette" fill="url(#fold)"/>
+ <g stroke="#ffdb92" fill="none">
+  <path d="M11 0V119L32 103 53 119V0" stroke-width=".9" opacity=".88"/>
+  <path d="M14 0V111L32 98 50 111V0" stroke-dasharray="1 2.5" stroke-width=".85" opacity=".8"/>
+  <path d="M32 2V19M25 27Q32 24 32 17Q32 24 39 27Q32 30 32 37Q32 30 25 27ZM20 42Q32 48 44 42M20 77Q32 71 44 77" stroke-width="1.15"/>
+  <path fill="#ffdb92" stroke="none" d="M32 22L34 27 32 32 30 27ZM17 26l2-2 2 2-2 2zm26 0 2-2 2 2-2 2zM29 83l3-3 3 3-3 3z"/>
+ </g>
+ <text x="32" y="67" text-anchor="middle" font-size="21" fill="#ffe3a0">CV</text>
+ <circle cx="32" cy="94" r="3.5" fill="#541d25" stroke="url(#brass)" stroke-width="2.5"/>
+ <g class="charm" stroke-linejoin="round">
+  <path d="M32 94V128" stroke="#805225" stroke-width="2.7"/><path d="M32 94V128" stroke="#ffe8a1" stroke-width="1.1" stroke-dasharray="2 1.2"/>
+  <g stroke="#845122" stroke-width="1" fill="url(#brass)">
+   <circle cx="32" cy="117" r="3.1"/><circle cx="32" cy="126" r="2.6"/>
+   <path d="M30 151H34V173H44V182H40V179H37V182H34V186Q32 189 30 186Z"/>
+   <rect x="27.5" y="151" width="9" height="4" rx="2"/><rect x="28" y="157" width="8" height="2.6" rx="1.3"/>
+   <path d="M31 161V185" stroke="#fff0a9"/>
+   <path d="M32 134L35 141 32 147 29 141Z"/>
+  </g>
+  <use href="#bow" stroke="#72411a" stroke-width="4.7" fill="none"/>
+  <use href="#bow" stroke="url(#brass)" stroke-width="3.1" fill="none"/>
+ </g>
+</svg>
+<span id="ribbon-hint" aria-hidden="true">View CV (PDF)</span>
+</a>
+<a class="name" href="{{ '/' | relative_url }}">Xingyu <i>(Shirley)</i> Liu</a>
+<div class="role">Cognitive scientist · Carnegie Mellon University</div>
+<a id="envelope" href="mailto:shirleyliu@cmu.edu" aria-controls="letter" aria-haspopup="dialog" aria-label="Contact {{ site.author | escape }}">
+<svg aria-hidden="true" viewBox="0 0 58 49" fill="none" stroke="#886337" stroke-width="1.3" stroke-linejoin="round">
+ <path class="flap" d="M4 15L26 2Q29 0 32 2L54 15" fill="#ead2a2"/>
+ <rect x="4" y="14" width="50" height="31" rx="2" fill="#f6e2b9"/>
+ <path d="M4 44L27 25Q29 23 31 25L54 44Z" fill="#f9e9c9"/>
+ <path d="M4 15L26 32Q29 34 32 32L54 15Z" fill="#fff4da"/>
+ <g class="seal"><circle cx="29" cy="31" r="6.9" fill="#983c50" stroke="#742536"/><circle cx="29" cy="31" r="5" stroke="#df9492" stroke-width=".8"/><path d="M29 27L30 30L33 31L30 32L29 35L28 32L25 31L28 30Z" fill="#ffe3a0" stroke="none"/></g>
+</svg><span>Contact</span></a></header>
+
+<nav class="academic" aria-label="Academic">
+  {% for entry in site.navigation %}
+    {% if entry.file %}
+      <a aria-label="{{ entry.title }}" href="{{ entry.file | remove: '.md' | prepend: '/' | append: '/' | relative_url }}">{{ entry.title }}</a>
+    {% endif %}
+  {% endfor %}
+</nav>
+<main>
+<section class="lead">
+<h1>The science of <em>wanting.</em></h1>
+<p class="sub">Understanding the minds behind choices.</p>
+<p class="bio">A seemingly simple choice can reveal a remarkably complex mind. It can reflect what we want, what we wish we wanted, or what we want others to think we want.</p>
+<p class="bio">Choice alone, then, is rarely a clear reflection of preferences.</p>
+<p class="bio">I draw on cognitive psychology and philosophy to investigate how we search for clues about preferences in our own and others’ choices, and what it would mean for artificial minds to have preferences of their own.</p>
+</section>
+<section id="glass" aria-labelledby="title">
+<h2 id="title"><span>Through the looking glass</span></h2>
+<p id="hint" hidden><span class="fine">Click to step through.</span><span class="touch">Tap to step through.</span></p>
+<div id="gallery">
+{% for m in site.data.wanting %}
+{% capture entrance %}
+<article data-room="{{ m.id }}"{% if m.detour %} class="detour"{% endif %} data-bridge="{{ m.bridge | escape }}" data-alt="{{ m.alt | escape }}">
+<h3><button disabled id="{{ m.id }}" class="mirror" aria-haspopup="dialog">
+{% if m.detour %}
+<span class="sign">
+<svg viewBox="0 0 192 48" aria-hidden="true" fill="none" stroke-linejoin="round">
+ <path d="M8 7L68 8L78 6L164 7L187 24L164 41L91 41L80 39L78 41L8 40L11 31L6 19Z" fill="#e9cf99" stroke="#947043" stroke-width="1.5"/>
+ <path d="M12 10Q48 12 66 10T123 10L163 10L181 24L163 38Q122 37 100 38T13 37L14 30L10 20Z" stroke="#ffefc4"/>
+ <path d="M14 14Q60 10 105 13M53 34L118 35M150 12L162 13L171 21M30 35L46 34" stroke="#b48f57" opacity=".58"/>
+ <path d="M21 20l3 5-3 4-3-4ZM163 20l3 5-3 4-3-4Z" fill="#806037"/>
+</svg>
+<span>A detour</span>
+</span>
+{% endif %}
+<span class="art">
+  {% for image in m.images %}
+    {% unless forloop.first %}<span class="{% if forloop.last %}window{% else %}still{% endif %}">{% endunless %}
+    <img src="{{ image | prepend: '/assets/wanting/' | relative_url }}" alt="">
+    {% unless forloop.first %}</span>{% endunless %}
+  {% endfor %}
+  <span class="mist" aria-hidden="true"></span>
+</span><span class="question">{{ m.question }}</span><span aria-hidden="true" class="subjects">{{ m.label }}</span></button></h3>
+<div id="notes-{{ m.id }}" class="notes" data-area="{{ m.area | escape }}" data-title="{{ m.room_title | escape }}">
+<p class="puzzle">{{ m.puzzle }}</p>
+{% for project in m.projects %}
+{% if project.area %}<p class="area">{{ project.area | escape }}</p>{% endif %}
+<section class="project">
+  <h3>{{ project.title }}</h3>
+  {% if project.intro %}<p>{{ project.intro | escape }}</p>{% endif %}
+  {% if project.lead %}<p>{{ project.lead | escape }}</p>{% endif %}
+  {% if project.method %}<p class="method">{{ project.method }}</p>{% endif %}
+  {% for block in project.blocks %}
+    {% if block.heading %}
+      <h4>{{ block.heading | escape }}</h4>
+    {% elsif block.inline %}
+      <p>{{ block.before | escape }}<a href="{{ block.url | escape }}" target="_blank" rel="noopener noreferrer">{{ block.link | escape }}</a>{{ block.after | escape }}</p>
+    {% elsif block.url %}
+      <a href="{{ block.url | relative_url | escape }}"{% if block.download %} download{% else %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ block.link | escape }}</a>
+    {% else %}
+      <p>{% if block.label %}<strong>{{ block.label | escape }}</strong> {% endif %}{{ block.text | escape }}</p>
+    {% endif %}
+  {% endfor %}
+</section>
+{% endfor %}
+</div>
+</article>
+{% endcapture %}
+{% if m.detour %}{% assign garden_path = entrance %}{% else %}{{ entrance }}{% endif %}
+{% endfor %}
+</div>
+<div class="junction" aria-hidden="true">
+<svg class="routes"><path data-line="0" pathLength="100"/><path data-line="1" pathLength="100"/><path data-line="2" pathLength="100"/></svg>
+<svg class="jewel" viewBox="0 0 90 50" fill="none" stroke="currentColor" stroke-width="1.35">
+ <path d="M45 1Q45 24 26 25Q45 26 45 49Q45 26 64 25Q45 24 45 1Z" fill="#f9ebc9"/>
+ <path d="M36 25Q26 20 12 25Q26 30 36 25M54 25Q64 20 78 25Q64 30 54 25"/>
+ <circle cx="45" cy="25" r="2.5" fill="currentColor"/><circle cx="5" cy="25" r="1.5"/><circle cx="85" cy="25" r="1.5"/>
+</svg></div>
+<div class="fork">
+<svg class="trail" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="paw-print">
+      <ellipse cx="-5.6" cy="-1.7" rx="1.63" ry="2.35" transform="rotate(-24 -5.6 -1.7)"/>
+      <ellipse cx="-2" cy="-4.6" rx="1.72" ry="2.48" transform="rotate(-10 -2 -4.6)"/>
+      <ellipse cx="2" cy="-4.6" rx="1.72" ry="2.48" transform="rotate(10 2 -4.6)"/>
+      <ellipse cx="5.6" cy="-1.7" rx="1.63" ry="2.35" transform="rotate(24 5.6 -1.7)"/>
+      <path d="M-4.7 3.8C-4.7 2.5-2.2-.9 0-.9S4.7 2.5 4.7 3.8C4.7 7.8 1.8 5.8 0 5.8S-4.7 7.8-4.7 3.8Z"/>
+    </g>
+  </defs>
+  <path class="walk" fill="none" stroke="none"/>
+  <g class="prints"></g>
+</svg>
+<section class="coda" aria-labelledby="underlying">
+<h2 id="underlying">What does a choice reveal about a preference?</h2>
+<p id="shared"></p>
+<p class="start-choice">Perhaps we could start with one of yours.</p>
+<div class="ornament" aria-hidden="true">✧</div>
+<p class="invitation">Imagine you’re a rabbit, and you’ve just arrived at a tea party.<br>The host offers you tea or coffee. Which would you choose?</p>
+<noscript><p>Turn on JavaScript to choose a drink and join the tea party.</p></noscript>
+<fieldset id="drinks" hidden>
+ <legend>Which would you choose?</legend>
+ <label>
+  <input type="radio" name="drink" value="tea">
+  <span class="cup">
+   <svg viewBox="0 0 92 65" aria-hidden="true">
+    <path class="steam" d="M38 17C30 9 44 10 37 3M47 16C42 10 53 10 48 5"/>
+    <path fill="#ead6ab" d="M6 50Q42 46 78 50L69 56Q42 62 15 56Z"/>
+    <path d="M9 51Q42 56 75 51M62 30C86 12 83 44 55 43M64 32C79 21 76 39 58 40"/>
+    <path fill="#fffaec" d="M15 25Q19 46 34 48L32 51Q42 54 51 51L49 48Q63 44 67 25Z"/>
+    <ellipse cx="41" cy="25" rx="26" ry="4.8" fill="#fff5d5"/>
+    <ellipse cx="41" cy="26.5" rx="22" ry="2.8" fill="#d69a4d" stroke="#ac642b"/>
+    <path d="M18 31Q42 38 64 31M34 48Q41 50 49 48M30 26L26 38"/>
+    <path fill="#e8b4b4" d="M22 39L26 37L29 40L28 46L21 45Z"/>
+    <path d="M36 41Q40 37 44 41T54 38" stroke="#6c8052"/>
+    <path fill="#af4c68" stroke="none" d="M43 40q-5-6 1-4q2-5 4 0q6 0 1 4q2 5-3 3q-5 2-3-3Z"/>
+   </svg>Tea
+  </span>
+ </label>
+ <label>
+  <input type="radio" name="drink" value="coffee">
+  <span class="cup">
+   <svg viewBox="0 0 92 65" aria-hidden="true">
+    <path class="steam" d="M35 13C28 7 42 8 35 2M45 13C39 8 52 7 46 2"/>
+    <path fill="#ead6ab" d="M8 51Q40 46 76 51L67 56Q42 61 17 56Z"/>
+    <path d="M11 51Q42 56 73 51M60 24C82 13 81 44 58 42M61 27C75 20 76 40 59 39"/>
+    <path fill="#fff9ed" d="M20 21L23 43Q24 53 41 52T59 43L62 21Z"/>
+    <ellipse cx="41" cy="21" rx="21" ry="4.5" fill="#f7dbaf"/>
+    <ellipse cx="41" cy="22" rx="18" ry="3" fill="#77402a"/>
+    <path d="M21 27Q41 33 61 27M24 45Q41 51 58 45"/>
+    <path fill="#869ca4" d="M41 32Q42 37 47 38Q42 39 41 44Q40 39 35 38Q40 37 41 32Z"/>
+    <ellipse cx="72" cy="54" rx="5.6" ry="3.3" transform="rotate(-33 72 54)" fill="#9e6242"/>
+    <path stroke="#fff0cf" d="M68 56Q71 56 72 54T76 52"/>
+   </svg>Coffee
+  </span>
+ </label>
+</fieldset>
+<div id="rsvp" hidden>
+<p id="chosen" role="status"></p>
+<button id="invite" hidden aria-controls="table" aria-expanded="false">
+<svg aria-hidden="true" width="34" height="32" viewBox="0 0 40 38" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none">
+<path d="M5 15q1 14 12 14t12-14H5Zm24 2q11-4 7 3q-2 4-9 4M2 30h33q-16 8-33 0ZM14 12c-5-5 6-5 1-10m6 10c-5-4 5-5 2-9"/>
+</svg><span>Join the tea party</span></button>
+</div>
+</section>
+{{ garden_path }}
+</div>
+</section>
+<section id="table" hidden aria-labelledby="rabbit">
+<div class="frontispiece"><img src="{{ '/assets/wanting/party.webp' | relative_url }}" alt="A rabbit sits by the lake at a tea party with the field mouse, the cygnet and the clockwork bird." width="1536" height="1024" loading="lazy"></div>
+<div class="story">
+<p class="eyebrow">Through the looking glass</p>
+<h2 id="rabbit" tabindex="-1">You chose {drink}.</h2>
+<p class="teaser">How confident should the other guests be that you prefer {drink} to {other}?<br><em>And how confident are you?</em></p>
+<p class="thread">Let’s keep your choice the same and change one detail at a time.</p>
+</div>
+<div class="lenses">
+{% for m in site.data.wanting %}
+<section class="lens">
+ <h3>{{ m.lens }}</h3>
+ <p>{{ m.idea }}</p>
+ <details>
+  <summary>{{ m.prompt }}</summary><p>{{ m.reply }}</p><a href="#{{ m.id }}">{{ m.label }}</a>
+ </details>
+</section>
+{% endfor %}
+</div>
+<p class="last-question">So, what did your preference for {drink} actually reveal?</p>
+<a class="return" href="#glass">Back to the mirrors</a>
+</section>
+</main>
+<footer>
+{% for profile in site.external %}
+  {% unless profile.title == 'Mail' %}
+    <a href="{{ profile.url | escape }}">{{ profile.title | replace: 'Linkedin', 'LinkedIn' }}</a>
+  {% endunless %}
+{% endfor %}
+</footer>
+<dialog id="letter" aria-labelledby="signature">
+<form method="dialog"><button aria-label="Close contact information" autofocus>×</button></form>
+<div class="stationery">
+<p class="salutation">Get in touch</p>
+<h2 id="signature">Xingyu <i>(Shirley)</i> Liu</h2>
+<div class="rosette" aria-hidden="true">✧</div>
+<p class="ask">If you’re interested in any of these questions or would like to collaborate, I’d love to hear from you.</p>
+<a href="mailto:shirleyliu@cmu.edu">shirleyliu@cmu.edu</a>
+</div>
+</dialog>
+<dialog id="room" aria-labelledby="room-title">
+<div class="inside">
+<div class="vista"><img alt="" id="landscape"></div>
+<div class="room-copy">
+<button id="leave" autofocus>Back to the mirrors</button>
+<p class="area" id="room-area"></p>
+<h2 id="room-title" tabindex="-1"></h2>
+<div id="room-research"></div>
+<button id="back-path" hidden>Back to the garden</button>
+<nav aria-label="Research questions"><button id="previous">Previous question</button><span id="position"></span><button id="next">Next question</button></nav>
+</div></div>
+</dialog>
+</body>
+</html>
